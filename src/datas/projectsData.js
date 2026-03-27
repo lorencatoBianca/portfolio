@@ -7,7 +7,7 @@ export const projectsData = [
     year: '2018',
     isTCC: true,
     link: '#',
-    github: 'https://github.com/BiancaGLorencato/SavePets'
+    github: '#'
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ export const projectsData = [
     year: '2022',
     isTCC: true,
     link: '#',
-    github: 'https://github.com/BiancaGLorencato/Web-RIAH'
+    github: '#'
   },
   {
     id: 3,
@@ -26,6 +26,6 @@ export const projectsData = [
     tags: ['React', 'CSS', 'JavaScript'],
     year: '2026',
     link: '#',
-    github: 'https://github.com/BiancaGLorencato/portifolio'
+    github: 'https://github.com/lorencatoBianca/portfolio'
   }
 ];

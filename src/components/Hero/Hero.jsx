@@ -79,7 +79,7 @@ const Hero = ({ onScroll }) => {
 
         {/* Right Column - Contact Info */}
         <div id="information" className="hero-contact glass-panel" style={{ padding: '2.5rem', borderRadius: '24px', background: 'linear-gradient(145deg, rgba(30, 19, 43, 0.4), rgba(10, 5, 20, 0.7))' }}>
-          <h3 style={{ fontSize: '1.75rem', marginBottom: '1rem' }}>Let's build something <span className="gradient-text">exceptional</span>.</h3>
+          <h3 style={{ fontSize: '1.75rem', marginBottom: '1rem' }}>Let's <span className="gradient-text">contact</span>.</h3>
           <p style={{ color: 'var(--text-muted)', fontSize: '1rem', lineHeight: '1.6', marginBottom: '2rem' }}>
             I am currently available for freelance opportunities or full-time roles. If you have a project that needs a creative touch and solid engineering, I'd love to hear about it.
           </p>
